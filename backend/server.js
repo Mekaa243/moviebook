@@ -38,9 +38,7 @@ const app = express();
 
 // CORS configuration
 app.use(cors({
-  origin: [
-    "https://moviebook-sand.vercel.app/"
-  ]
+  origin: "https://moviebook-sand.vercel.app"
 }));
 
 app.use(express.json());
