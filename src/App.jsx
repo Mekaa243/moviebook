@@ -4,8 +4,7 @@ import "./App.css";
 const timings = ["10:00 AM", "1:30 PM", "4:30 PM", "7:30 PM"];
 
 const api = async (url, options) => {
-  const r = await fetch(url, options);
-  const data = await r.json().catch(() => ({}));
+const r = await fetch(`https://moviebook-rzzz.onrender.com${url}`, options);  const data = await r.json().catch(() => ({}));
   if (!r.ok) throw new Error(data.message || "Server not connected");
   return data;
 };
